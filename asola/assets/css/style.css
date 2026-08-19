@@ -1,0 +1,55 @@
+:root {
+  --tsu-green: #0b6e4f;
+  --tsu-green-dark: #084a35;
+  --tsu-gold: #d4a017;
+}
+
+body {
+  background-color: #f4f7f6;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.tsu-navbar {
+  background-color: var(--tsu-green-dark);
+}
+
+.btn-tsu {
+  background-color: var(--tsu-green);
+  border-color: var(--tsu-green);
+  color: #fff;
+}
+.btn-tsu:hover {
+  background-color: var(--tsu-green-dark);
+  color: #fff;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-radius: 12px;
+}
+
+.status-badge-open        { background-color: #dc3545; }
+.status-badge-in_progress { background-color: #fd7e14; }
+.status-badge-resolved    { background-color: #198754; }
+.status-badge-closed      { background-color: #6c757d; }
+
+.status-badge {
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.auth-card {
+  max-width: 460px;
+  margin: 40px auto;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--tsu-green) 0%, var(--tsu-green-dark) 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 50px 30px;
+}
